@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Timéo Steeg — Développeur Web</title>
+  <meta name="description" content="Portfolio de Timéo Steeg, développeur web et étudiant en BUT MMI à Mulhouse." />
+  <meta name="theme-color" content="#05030a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='40' fill='%23b44dff'/></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@500;700;800&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+</head>
+<body class="is-loading">
+  <!-- Preloader -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__top"></div>
+    <div class="loader__bottom"></div>
+    <div class="loader__inner">
+      <span class="loader__label mono">Initialisation de l'expérience</span>
+      <span class="loader__count"><span id="loader-count">0</span>%</span>
+      <div class="loader__bar"><span id="loader-bar"></span></div>
+    </div>
+  </div>
+
+  <!-- WebGL background -->
+  <canvas id="webgl" aria-hidden="true"></canvas>
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- Cursor -->
+  <div class="cursor" aria-hidden="true"><div class="cursor__dot"></div><div class="cursor__ring"><span class="cursor__label"></span></div></div>
+
+  <!-- Header -->
+  <header class="nav">
+    <a href="#top" class="nav__logo" data-cursor="hover">TS<span>.</span></a>
+    <nav class="nav__links">
+      <a href="#about" data-scramble>À propos</a>
+      <a href="#work" data-scramble>Projets</a>
+      <a href="#skills" data-scramble>Compétences</a>
+      <a href="#path" data-scramble>Parcours</a>
+    </nav>
+    <a href="#contact" class="nav__cta magnetic" data-cursor="hover"><span>Me contacter</span></a>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero__meta mono">
+        <span class="pill"><i></i> En recherche d'alternance</span>
+        <span>Mulhouse, FR — <span id="clock">--:--</span></span>
+      </div>
+
+      <h1 class="hero__title">
+        <span class="line"><span class="word" data-split>Timéo</span></span>
+        <span class="line line--indent"><span class="word outline" data-split>Steeg</span></span>
+      </h1>
+
+      <div class="hero__bottom">
+        <p class="hero__lead reveal-up">
+          Développeur web &amp; étudiant <strong>BUT MMI</strong>.<br />
+          Je conçois des interfaces <em>vivantes</em>, du pixel au code.
+        </p>
+        <div class="hero__scroll mono">
+          <span>Scroll</span>
+          <div class="hero__scroll-line"><i></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track">
+        <span>HTML</span><b>✦</b><span>CSS</span><b>✦</b><span>JavaScript</span><b>✦</b><span>PHP</span><b>✦</b><span>SQL</span><b>✦</b><span>Python</span><b>✦</b><span>Figma</span><b>✦</b><span>Three.js</span><b>✦</b>
+        <span>HTML</span><b>✦</b><span>CSS</span><b>✦</b><span>JavaScript</span><b>✦</b><span>PHP</span><b>✦</b><span>SQL</span><b>✦</b><span>Python</span><b>✦</b><span>Figma</span><b>✦</b><span>Three.js</span><b>✦</b>
+      </div>
+    </div>
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+      <div class="section-label mono"><span>01</span> — Qui suis-je</div>
+      <p class="about__text" data-words>
+        Depuis plusieurs années, je développe un fort intérêt pour la création de sites web et le webdesign.
+        Étudiant en BUT Métiers du Multimédia et de l'Internet à l'IUT de Mulhouse, je cherche une alternance
+        pour mes deuxième et troisième années, avec un objectif clair&nbsp;: devenir développeur web.
+      </p>
+
+      <div class="about__grid">
+        <div class="about__photo tilt" data-cursor="hover">
+          <img src="./img/moi.jpg" alt="Portrait de Timéo Steeg" />
+          <div class="about__photo-glare"></div>
+          <span class="about__photo-tag mono">// timeo.jpg</span>
+        </div>
+        <div class="about__stats">
+          <div class="stat"><span class="stat__num" data-count="4">0</span><span class="stat__label mono">Projets réalisés</span></div>
+          <div class="stat"><span class="stat__num" data-count="13">0</span><span class="stat__label mono">Technos &amp; outils</span></div>
+          <div class="stat"><span class="stat__num" data-count="2025">0</span><span class="stat__label mono">Entrée en BUT MMI</span></div>
+          <div class="stat"><span class="stat__num">∞</span><span class="stat__label mono">Curiosité</span></div>
+          <div class="about__interests">
+            <span class="mono">Hors écran :</span>
+            <span class="chip">🎮 Jeux vidéo solo</span>
+            <span class="chip">🏎️ Voitures japonaises</span>
+            <span class="chip">💪 Musculation</span>
+            <span class="chip">⌨️ Programmation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK (horizontal) -->
+    <section class="work" id="work">
+      <div class="work__pin">
+        <div class="work__head">
+          <div class="section-label mono"><span>02</span> — Projets sélectionnés</div>
+          <h2 class="big-title">Le <span class="outline">travail</span></h2>
+        </div>
+        <div class="work__track">
+          <article class="card tilt" data-cursor="view">
+            <a href="https://timeo-steeg.page.gd/" target="_blank" rel="noopener" class="card__link" aria-label="Voir le projet Produire un site web"></a>
+            <div class="card__media"><img src="./img/sae105.webp" alt="Capture du site réalisé pour la SAÉ 105" loading="lazy" /></div>
+            <div class="card__body">
+              <span class="card__num mono">01 / SAÉ</span>
+              <h3>Produire un site web</h3>
+              <p>Concevoir, intégrer et développer les vues d'un site à partir d'un cahier des charges et d'un jeu de données structurées.</p>
+              <div class="card__tags mono"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            </div>
+          </article>
+          <article class="card tilt" data-cursor="view">
+            <a href="https://zelda-wiki.page.gd/" target="_blank" rel="noopener" class="card__link" aria-label="Voir le projet Zelda Wiki"></a>
+            <div class="card__media"><img src="./img/sae203.webp" alt="Capture du wiki Zelda connecté à une base de données" loading="lazy" /></div>
+            <div class="card__body">
+              <span class="card__num mono">02 / SAÉ 203</span>
+              <h3>Site avec source de données</h3>
+              <p>Un wiki connecté à une base de données, avec des interactions simples et intuitives, pensé pour l'accessibilité.</p>
+              <div class="card__tags mono"><span>HTML</span><span>CSS</span><span>JS</span><span>PHP</span><span>SQL</span></div>
+            </div>
+          </article>
+          <article class="card tilt" data-cursor="hover">
+            <div class="card__media"><img src="./img/adf.webp" alt="Formulaire d'inscription pour l'association ADF" loading="lazy" /></div>
+            <div class="card__body">
+              <span class="card__num mono">03 / Client</span>
+              <h3>Inscription ADF</h3>
+              <p>Formulaire d'inscription pour une association de self-défense : mon premier projet concret en PHP &amp; SQL.</p>
+              <div class="card__tags mono"><span>HTML</span><span>CSS</span><span>JS</span><span>PHP</span><span>SQL</span></div>
+            </div>
+          </article>
+          <article class="card tilt" data-cursor="hover">
+            <div class="card__media"><img src="./img/portfolio.webp" alt="Capture de l'ancien portfolio cyberpunk" loading="lazy" /></div>
+            <div class="card__body">
+              <span class="card__num mono">04 / Perso</span>
+              <h3>Portfolio cyberpunk</h3>
+              <p>La première version de mon portfolio : un univers néon et immersif pour présenter compétences et projets.</p>
+              <div class="card__tags mono"><span>HTML</span><span>CSS</span><span>JS</span></div>
+            </div>
+          </article>
+          <div class="card card--end">
+            <span class="mono">Prochain projet ?</span>
+            <a href="#contact" class="big-link magnetic" data-cursor="hover"><span>Le vôtre&nbsp;→</span></a>
+          </div>
+        </div>
+        <div class="work__progress"><span></span></div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section class="skills" id="skills">
+      <div class="section-label mono"><span>03</span> — Boîte à outils</div>
+      <div class="skills__grid">
+        <div class="skills__sphere" id="sphere" data-cursor="drag"></div>
+        <div class="skills__list">
+          <h2 class="big-title">Stack<br /><span class="outline">&amp; outils</span></h2>
+          <div class="skill-group">
+            <h4 class="mono">Développement</h4>
+            <div class="skill" style="--lvl:.9"><span>HTML5</span><em class="mono">Maîtrisé</em><i></i></div>
+            <div class="skill" style="--lvl:.88"><span>CSS3</span><em class="mono">Maîtrisé</em><i></i></div>
+            <div class="skill" style="--lvl:.8"><span>Python</span><em class="mono">Maîtrisé</em><i></i></div>
+            <div class="skill" style="--lvl:.6"><span>JavaScript</span><em class="mono">En progression</em><i></i></div>
+            <div class="skill" style="--lvl:.55"><span>PHP</span><em class="mono">En progression</em><i></i></div>
+            <div class="skill" style="--lvl:.55"><span>SQL</span><em class="mono">En progression</em><i></i></div>
+          </div>
+          <div class="skill-group">
+            <h4 class="mono">Outils</h4>
+            <div class="skill" style="--lvl:.9"><span>VS Code</span><em class="mono">Maîtrisé</em><i></i></div>
+            <div class="skill" style="--lvl:.8"><span>phpMyAdmin</span><em class="mono">Maîtrisé</em><i></i></div>
+            <div class="skill" style="--lvl:.6"><span>Git &amp; GitHub</span><em class="mono">En progression</em><i></i></div>
+          </div>
+          <div class="skill-group">
+            <h4 class="mono">Design</h4>
+            <div class="skill" style="--lvl:.85"><span>Figma</span><em class="mono">Maîtrisé</em><i></i></div>
+            <div class="skill" style="--lvl:.55"><span>Photoshop</span><em class="mono">En progression</em><i></i></div>
+            <div class="skill" style="--lvl:.5"><span>Illustrator</span><em class="mono">En progression</em><i></i></div>
+            <div class="skill" style="--lvl:.35"><span>Premiere Pro</span><em class="mono">Apprentissage</em><i></i></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PATH -->
+    <section class="path" id="path">
+      <div class="section-label mono"><span>04</span> — Parcours</div>
+      <h2 class="big-title">D'où je <span class="outline">viens</span></h2>
+      <div class="timeline">
+        <div class="timeline__line"><span></span></div>
+        <div class="tl-item">
+          <span class="tl-item__date mono">2025 — Aujourd'hui</span>
+          <h3>BUT Métiers du Multimédia et de l'Internet</h3>
+          <span class="tl-item__place">IUT de Mulhouse</span>
+          <p>Création de sites, développement web, maquettes Figma.</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-item__date mono">2025 — Aujourd'hui</span>
+          <h3>Caissier cinéma</h3>
+          <span class="tl-item__place">La Passerelle, Rixheim</span>
+          <p>Accueil et conseil client, gestion des caisses.</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-item__date mono">Été 2024 &amp; 2025</span>
+          <h3>Job d'été — chaîne de montage</h3>
+          <span class="tl-item__place">Rational, Wittenheim</span>
+          <p>Travail en équipe, rigueur, découverte du monde industriel.</p>
+        </div>
+        <div class="tl-item">
+          <span class="tl-item__date mono">2024 — 2025</span>
+          <h3>Baccalauréat général</h3>
+          <span class="tl-item__place">Don Bosco, Landser</span>
+          <p>Spécialités Maths &amp; NSI : premiers programmes, projets en groupe.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+      <div class="section-label mono"><span>05</span> — Contact</div>
+      <p class="contact__kicker mono">Un projet, une alternance, une idée ?</p>
+      <a href="mailto:timeosteeg@gmail.com" class="contact__title" data-cursor="mail">
+        <span class="line"><span class="word" data-split>Travaillons</span></span>
+        <span class="line"><span class="word outline" data-split>ensemble</span></span>
+      </a>
+      <div class="contact__actions">
+        <a href="mailto:timeosteeg@gmail.com" class="btn magnetic" data-cursor="hover"><span>timeosteeg@gmail.com</span></a>
+        <button class="btn btn--ghost magnetic" id="copy-mail" data-cursor="hover"><span>Copier l'email</span></button>
+      </div>
+      <footer class="footer mono">
+        <span>© <span id="year"></span> Timéo Steeg</span>
+        <div class="footer__links">
+          <a href="https://github.com/Timeo46464" target="_blank" rel="noopener" data-scramble>GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/timeo-steeg/" target="_blank" rel="noopener" data-scramble>LinkedIn ↗</a>
+        </div>
+        <span>Fait main avec Three.js &amp; GSAP</span>
+      </footer>
+    </section>
+  </main>
+
+  <div class="toast mono" id="toast">Email copié ✓</div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
