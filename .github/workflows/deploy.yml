@@ -1,9 +1,10 @@
 name: Deploy to GitHub Pages
 
-# Lancement manuel : GitHub Pages sur un dépôt privé demande un plan GitHub Pro.
-# Active Pages (Settings → Pages → Source : GitHub Actions) puis lance ce workflow,
-# ou ajoute `push: { branches: [main] }` pour déployer à chaque push.
+# Déploie à chaque push sur main (et à la demande depuis l'onglet Actions).
+# Prérequis : Settings → Pages → Source : GitHub Actions.
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 
 permissions:

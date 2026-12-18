@@ -30,7 +30,7 @@ npm run preview   # sert dist/ en local
 Le build est un site statique (`dist/`) avec des chemins relatifs, il fonctionne partout :
 
 - **Vercel / Netlify** (gratuit, marche avec un dépôt privé) : importer le dépôt, commande `npm run build`, dossier `dist`.
-- **GitHub Pages** : nécessite GitHub Pro pour un dépôt privé. Activer Pages (Settings → Pages → Source : *GitHub Actions*), puis lancer le workflow *Deploy to GitHub Pages* dans l'onglet Actions.
+- **GitHub Pages** : Settings → Pages → Source : *GitHub Actions*. Le workflow *Deploy to GitHub Pages* publie ensuite le site à chaque push sur `main`, à l'adresse https://timeo46464.github.io/portfolio-3d/.
 
 ## Structure
 
